@@ -22,7 +22,6 @@ Built by Hai Truong — GRC & Privacy Consultant, CIPT in progress (IAPP)
 
 Portfolio: candorprivacy.com
 LinkedIn: linkedin.com/in/haimtruong
-Email: haimtruong@gmail.com
 License
 
 MIT — see LICENSE for details.
